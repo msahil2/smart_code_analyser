@@ -1,11 +1,2 @@
-# Smart Code Analyzer — Dependencies
-# =====================================
-# Core analysis uses ONLY the Python standard library.
-# Flask is needed only for the web interface (web/app.py).
-# Pytest is needed only for running the test suite.
-
-# Web interface (optional)
 flask>=2.3.0
-
-# Testing (optional)
-pytest>=7.4.0
+gunicorn>=21.0.0
